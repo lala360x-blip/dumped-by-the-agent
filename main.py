@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I loved our late-night merges, but your force-push to main made my heart throw a merge conflict."
+TEXT = "I loved our late-night merges, but you force-pushed my feelings to main and called the conflict a quick patch."
 
 
 def main() -> None:
